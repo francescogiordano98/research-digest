@@ -1,6 +1,11 @@
 {
  "issues": [
   {
+   "number": 2,
+   "date": "2026-11-23",
+   "count": 163
+  },
+  {
    "number": 1,
    "date": "2026-11-17",
    "count": 254
